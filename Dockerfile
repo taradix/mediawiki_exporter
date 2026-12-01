@@ -13,6 +13,8 @@ RUN CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build \
     -o /bin/mediawiki_exporter
 
 FROM alpine:3.24
+# Links the ghcr package to the repository.
+LABEL org.opencontainers.image.source=https://github.com/taradix/mediawiki_exporter
 
 RUN apk --no-cache add ca-certificates
 
