@@ -1,7 +1,7 @@
 # Mediawiki Exporter
 The Mediawiki exporter is a [Prometheus exporter](https://prometheus.io/docs/instrumenting/exporters/) for [Mediawiki](https://www.mediawiki.org/wiki/MediaWiki). It reports on data such as the number or users, number of edits, and the number of [pages and articles](https://www.mediawiki.org/wiki/Manual:Article_count).
 
-The container image for the exporter is available at [clockworksoul/mediawiki-exporter](https://hub.docker.com/repository/docker/clockworksoul/mediawiki-exporter/).
+The container image for the exporter is available at [ghcr.io/taradix/mediawiki_exporter](https://github.com/taradix/mediawiki_exporter/pkgs/container/mediawiki_exporter).
 
 ## Metrics
 
@@ -30,8 +30,8 @@ To execute this exporter, you must specify the URL of the Mediawiki instance tha
 This exporter supports three optional environment variables.
 
 1. `MEDIAWIKI_API_URL` -- Specifies the URL of the evaluated Mediawiki instance.
-3. `MEDIAWIKI_USERNAME`  -- The [bot username](https://www.mediawiki.org/wiki/Manual:Bot_passwords) (_not_ a user username), if authentication is required.
-2. `MEDIAWIKI_PASSWORD` -- The [bot password](https://www.mediawiki.org/wiki/Manual:Bot_passwords) (_not_ a user password), if authentication is required.
+2. `MEDIAWIKI_USERNAME` -- The [bot username](https://www.mediawiki.org/wiki/Manual:Bot_passwords) (_not_ a user username), if authentication is required.
+3. `MEDIAWIKI_PASSWORD` -- The [bot password](https://www.mediawiki.org/wiki/Manual:Bot_passwords) (_not_ a user password), if authentication is required.
 
 ## Exit status codes
 
