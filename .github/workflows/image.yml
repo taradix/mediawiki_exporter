@@ -45,3 +45,11 @@ jobs:
             ghcr.io/${{ github.repository }}:${{ github.sha }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
+
+  security-scan:
+    if: github.event_name != 'pull_request'
+    needs: image
+    permissions:
+      contents: read
+      security-events: write
+    uses: taradix/.github/.github/workflows/security-scan.yml@66cdb935cf25ccbd06150e88a06fdec4b6f4f8a8 # v5
