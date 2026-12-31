@@ -16,7 +16,7 @@ FROM alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c60
 # Links the ghcr package to the repository.
 LABEL org.opencontainers.image.source=https://github.com/taradix/mediawiki_exporter
 
-RUN apk --no-cache add ca-certificates
+RUN apk upgrade --no-cache && apk --no-cache add ca-certificates
 
 COPY --from=builder /bin/mediawiki_exporter /bin/
 
