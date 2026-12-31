@@ -1,0 +1,5 @@
+# Lets taradix/.github's scan-images find the image the workflow builds.
+services:
+  mediawiki_exporter:
+    build: .
+    image: ghcr.io/taradix/mediawiki_exporter:${IMAGE_TAG:-latest}
